@@ -1,0 +1,163 @@
+scripts/lighthouse-runs.test.mjs
+  s_6e00cd0a4b2b67::t_275e100412486d 1-51
+.github/workflows/benchmark.yml
+  s_b9450a356bc06f::t_5bbb2c0690f51a 93
+.github/workflows/publish-bench-pages.yml
+  s_6e00cd0a4b2b67::t_1068a61dc3d5c3 3,15-18,21
+  s_6e00cd0a4b2b67::t_48a711a7befd52 22
+pages/index.html
+  s_b9450a356bc06f::t_65940fd6e43d45 1-48,50-52
+  s_b9450a356bc06f::t_84d1c3751f0f39 49
+scripts/lighthouse-runs.mjs
+  s_6e00cd0a4b2b67::t_2114082bb62b61 1-99
+.github/workflows/a11y.yml
+  s_6e00cd0a4b2b67::t_38f9b3edcfe4a2 23
+  s_b9450a356bc06f::t_c06688ae03068b 106-110,114
+  s_6e00cd0a4b2b67::t_51f27d9136fcdd 111-113
+  s_6e00cd0a4b2b67::t_f90a3496833187 17,20-22
+pages/lighthouse/index.html
+  s_b9450a356bc06f::t_bd369c3fc742d3 1-56
+pages/shared/reports.css
+  s_6e00cd0a4b2b67::t_a81b111358d590 286,292
+  s_b9450a356bc06f::t_9abe882c1d147f 1-15,23-37,45-57,85-86,102
+  s_b9450a356bc06f::t_1adcdae9b013ea 99-101,103-105
+  s_6e00cd0a4b2b67::t_b5b8b906357020 229-277,279-284,309-310,317-333
+  s_b9450a356bc06f::t_485fa03fc2cc37 226-227
+  s_b9450a356bc06f::t_da34bf0f14c238 212
+  s_b9450a356bc06f::t_3d701a9e6e1d71 82-84,87-89
+  s_b9450a356bc06f::t_b6bebca193f28e 96-97
+  s_b9450a356bc06f::t_6db6e180ba952a 184-185
+  s_b9450a356bc06f::t_53379d9161d309 129-133
+  s_b9450a356bc06f::t_7e485e2ab7f58b 206
+  s_b9450a356bc06f::t_9d531dd5462df8 208-210
+  s_b9450a356bc06f::t_c3c08c6da90f87 16-18
+  s_6e00cd0a4b2b67::t_1ce19236b6a8e4 278,285,287-288,291,293-296,298-300,302-303,307,311
+  s_b9450a356bc06f::t_83141177eba759 42-44,58-60
+  s_b9450a356bc06f::t_ae8c091c4bafdf 203
+  s_b9450a356bc06f::t_aa91c9b335edc8 91-94
+  s_6e00cd0a4b2b67::t_1c570ee23d188e 289-290,297,301,308
+  s_b9450a356bc06f::t_5d7f65676dbb9e 174-179
+  s_b9450a356bc06f::t_2c2c2a677ed761 193-194
+  s_6e00cd0a4b2b67::t_23b75ff2765bfd 304-306,312-316
+  s_b9450a356bc06f::t_dfa0ac125ad162 69-73
+  s_b9450a356bc06f::t_89be0d86482017 214-215
+  s_b9450a356bc06f::t_8d682785b0af09 222
+  s_b9450a356bc06f::t_091a7796f2c946 220
+  s_b9450a356bc06f::t_8c25423625f588 20-22,38-40
+  s_b9450a356bc06f::t_0f68c2b9e786c9 62-67
+  s_b9450a356bc06f::t_94a0513a9cdf64 107-108
+  s_b9450a356bc06f::t_a49ca135516b20 217-218
+  s_b9450a356bc06f::t_7f00e49c143242 196-201
+  s_b9450a356bc06f::t_d6748a827b80c6 124-127
+  s_b9450a356bc06f::t_d990efc53badc2 181-182
+  s_b9450a356bc06f::t_5cc944889068ba 76-80
+  s_b9450a356bc06f::t_271f8aa7a85e25 118-119
+  s_b9450a356bc06f::t_2ff996203d259e 121-122
+  s_b9450a356bc06f::t_03d0879b6e6cb8 187-188
+  s_b9450a356bc06f::t_b1ec9da042b89c 110-113
+  s_b9450a356bc06f::t_fbebe1bf903b2f 190-191
+  s_b9450a356bc06f::t_ff6d6eae5a39f2 19,41,61,68,74-75,81,90,95,98,106,109,114,117,120,123,128,134-173,180,183,186,189,192,195,202,204-205,207,211,213,216,219,221,223-225,228
+  s_b9450a356bc06f::t_dcf74196562df9 115-116
+pages/lighthouse/container/index.html
+  s_6e00cd0a4b2b67::t_6f5822f84fb49c 48
+  s_b9450a356bc06f::t_fea5ede2389db4 1-47,49-61
+scripts/publish-gh-pages.sh
+  s_6e00cd0a4b2b67::t_8f1a31be1827d2 1-75
+docs/superpowers/specs/2026-11-30-pages-reports-hub-design.md
+  s_b9450a356bc06f::t_6662a7cfb5d224 1-32
+.github/workflows/lighthouse.yml
+  s_6e00cd0a4b2b67::t_e8a7d5fbc3fbf7 24
+  s_6e00cd0a4b2b67::t_3d2330ee23c3b6 102,106-109
+  s_6e00cd0a4b2b67::t_1c8a4423cb607a 84
+  s_6e00cd0a4b2b67::t_e40b76d514c8e0 18,21-23
+  s_b9450a356bc06f::t_893e888006910c 101,103-105,110
+scripts/lighthouse-latest-pages.mjs
+  s_6e00cd0a4b2b67::t_b6aecd9d43ab3a 108-109,111,115-117,123
+  s_6e00cd0a4b2b67::t_7b82147f7f9ffa 6
+  s_b9450a356bc06f::t_2e4846df0c0b19 1-2,14-21,28,30,33,35-36,39,41,48-50,53-54,74-75,77-78,80-81,90-97,131-135,144,166-170,206,225
+  s_6e00cd0a4b2b67::t_4a45be036840e7 114
+  s_6e00cd0a4b2b67::t_86b4411dfd405a 110,112-113
+  s_6e00cd0a4b2b67::t_be8fc25b16b5af 22-27,43,46,51,55-66,86-87,98-107,118-122,124-130,136-143,145-165,171-182,185-192,194,197-205,207-218,220-224
+  s_6e00cd0a4b2b67::t_20299a88acbb38 3-5,7-13,29,31-32,34,37-38,40,42,44-45,47,52,67-73,76,79,83-85,88-89,183-184,193,195-196,219
+  s_b9450a356bc06f::t_53293464fededa 82
+lighthouserc.json
+  s_b9450a356bc06f::t_0d9072f9d591ec 22-23
+pages/publish.sh
+  s_b9450a356bc06f::t_d6376b5471cf83 1-34
+.github/workflows/lighthouse-prod.yml
+  s_6e00cd0a4b2b67::t_b6f1cff43bce14 65,69-72
+  s_6e00cd0a4b2b67::t_2d645bf5c1784b 48
+  s_6e00cd0a4b2b67::t_21cb23926ed205 26
+  s_6e00cd0a4b2b67::t_a32f9fab614074 20,23-25
+  s_b9450a356bc06f::t_b20bc3264f1ba0 63-64,66-68
+pages/shared/charts.js
+  s_6e00cd0a4b2b67::t_fc6f3b19fe08a1 388,398-405,441
+  s_6e00cd0a4b2b67::t_3f6a45bea9f02e 230
+  s_6e00cd0a4b2b67::t_7d3b9f702dd567 163-166,168-171
+  s_6e00cd0a4b2b67::t_23b081ec8bdf9d 456,460-483
+  s_6e00cd0a4b2b67::t_4e6c58f3f4a364 333
+  s_b9450a356bc06f::t_3fcf42ee41e3e0 1-162,167,172-204,207-209,231-332,334-386,389-397,406-440,442-455,457-459,484-544
+  s_6e00cd0a4b2b67::t_da05328cf3a647 205-206,210-229
+  s_6e00cd0a4b2b67::t_5a4c2c6e52215d 387
+pages/a11y/index.html
+  s_b9450a356bc06f::t_f878921d2e7cdb 1-44
+pages/bench/container/index.html
+  s_b9450a356bc06f::t_e610d50134e6cd 8,13,17,43-44,46
+.github/workflows/benchmark-staging.yml
+  s_b9450a356bc06f::t_af146738fe15d3 50
+package.json
+  s_6e00cd0a4b2b67::t_66ffc1237a9892 19-22
+pages/lighthouse/production/index.html
+  s_b9450a356bc06f::t_13ac60ca4826df 1-47,49-61
+  s_6e00cd0a4b2b67::t_b1faea895263c4 48
+pages/bench/production/index.html
+  s_b9450a356bc06f::t_8d2ae38ca930d2 8,13,17,43-44,46
+scripts/lighthouse-summary.mjs
+  s_6e00cd0a4b2b67::t_a3c24ae61eda76 1-2,5-13,16-17,23-24,26,28-30,35-36
+README.md
+  s_b9450a356bc06f::t_bf0d3f11aeaacb 102,106
+  s_b9450a356bc06f::t_7e177d9fa34258 126
+  s_b9450a356bc06f::t_c537184f1c67c6 37-48
+pages/bench/publish.sh
+  s_b9450a356bc06f::t_4f78d73bfb31e4 2,4
+.github/workflows/publish-pages.yml
+  s_b9450a356bc06f::t_8b88c5afb66bcc 1-10,13-17,22-34
+  s_6e00cd0a4b2b67::t_5c8ae69175b85e 11-12,18-21,35-36
+pages/bench/index.html
+  s_b9450a356bc06f::t_3c47f4ca1bb56f 8,13,17,47-48,50
+pages/a11y/container/index.html
+  s_b9450a356bc06f::t_af2e26c7bb7333 1-46,48-58
+  s_6e00cd0a4b2b67::t_cceba8354f16eb 47
+.github/workflows/benchmark-prod.yml
+  s_b9450a356bc06f::t_fc34f8c887ce8a 50
+pages/shared/site-nav.js
+  s_b9450a356bc06f::t_bf1657ab9b2f3f 1-22
+pages/bench/staging/index.html
+  s_b9450a356bc06f::t_4c73e6be7390d5 8,13,17,43-44,46
+docs/superpowers/plans/2026-11-30-pages-reports-hub.md
+  s_b9450a356bc06f::t_48a2c4927e1cf1 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9ce8ddf9da89b9cfa8ef812552258e0be218bd64",
+  "prompts": {},
+  "sessions": {
+    "s_6e00cd0a4b2b67": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2aaeb4bb-5642-4a88-bc1e-9fdabebc523f",
+        "model": "default"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    },
+    "s_b9450a356bc06f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1bd97766-acd4-49d3-bb31-b1719f9da3e6",
+        "model": "default"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
