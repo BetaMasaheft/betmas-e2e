@@ -5,6 +5,9 @@ set -euo pipefail
 # Queries eXist for distinct expanded bm: ptrs, EthioStudies @tag values, and
 # exception @bm; fails if any ptr is in neither set.
 # Fail closed: any curl/REST failure exits non-zero.
+#
+# CI entrypoint: .github/workflows/bibl-coverage.yml (not Test against Container).
+# Offline twin: expanded/scripts/ci/check-bibl-ptrs.sh — keep allowlist semantics aligned.
 
 EXIST_REST="${EXIST_REST:-http://localhost:8081/exist/rest/db}"
 AUTH="${EXIST_AUTH:-admin:}"

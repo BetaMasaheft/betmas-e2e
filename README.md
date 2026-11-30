@@ -1,9 +1,10 @@
 # betmas-e2e
 
 [![Test against Container](https://github.com/BetaMasaheft/betmas-e2e/actions/workflows/test-container.yml/badge.svg)](https://github.com/BetaMasaheft/betmas-e2e/actions/workflows/test-container.yml)
+[![Bibliography coverage](https://github.com/BetaMasaheft/betmas-e2e/actions/workflows/bibl-coverage.yml/badge.svg)](https://github.com/BetaMasaheft/betmas-e2e/actions/workflows/bibl-coverage.yml)
 [![Cypress Tests](https://github.com/BetaMasaheft/betmas-e2e/actions/workflows/main.yml/badge.svg)](https://github.com/BetaMasaheft/betmas-e2e/actions/workflows/main.yml)
 
-End-to-end tests for Beta maṣāḥǝft. The PR gate is **Test against Container** (`test-container.yml`). `main.yml` is the production Firefox run (push to `main` and Saturday cron).
+End-to-end tests for Beta maṣāḥǝft. The PR UI gate is **Test against Container** (`test-container.yml`). **Bibliography coverage** (`bibl-coverage.yml`) is a separate data gate (expanded `bm:` ptrs vs EthioStudies + exceptions). `main.yml` is the production Firefox run (push to `main` and Saturday cron).
 
 ## Requirements
 
