@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795949126484,
+  "lastUpdate": 1796039950336,
   "repoUrl": "https://github.com/BetaMasaheft/betmas-e2e",
   "entries": {
     "Staging slow pages": [
@@ -2812,6 +2812,82 @@ window.BENCHMARK_DATA = {
             "value": 169,
             "unit": "ms",
             "extra": "target=staging budget=60000ms samples=[4965, 169, 167]"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Duncan Paterson",
+            "username": "duncdrum",
+            "email": "duncdrum@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "743d0aa28add88ff3a3dae067af88c0cc5e07a2e",
+          "message": "Merge pull request #142 from BetaMasaheft/chore/bibl-coverage-own-workflow\n\nci: bibliography coverage as its own workflow",
+          "timestamp": "2026-11-30T11:40:01Z",
+          "url": "https://github.com/BetaMasaheft/betmas-e2e/commit/743d0aa28add88ff3a3dae067af88c0cc5e07a2e"
+        },
+        "date": 1796039949909,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "catalog-hp1-smoke",
+            "value": 8116,
+            "unit": "ms",
+            "extra": "target=staging stat=p95 budget=30000ms samples=[8116, 316, 315]"
+          },
+          {
+            "name": "catalog-hp2-institutions",
+            "value": 636,
+            "unit": "ms",
+            "extra": "target=staging stat=p95 budget=10000ms samples=[594, 547, 636]"
+          },
+          {
+            "name": "catalog-hp4-bibliography",
+            "value": 3224,
+            "unit": "ms",
+            "extra": "target=staging stat=p95 budget=30000ms samples=[3224, 315, 310]"
+          },
+          {
+            "name": "newsearch-mss-filter",
+            "value": 205,
+            "unit": "ms",
+            "extra": "target=staging budget=30000ms samples=[5645, 205, 110]"
+          },
+          {
+            "name": "manuscripts-browse",
+            "value": 203,
+            "unit": "ms",
+            "extra": "target=staging budget=10000ms samples=[1780, 203, 110]"
+          },
+          {
+            "name": "catalogues-list",
+            "value": 106,
+            "unit": "ms",
+            "extra": "target=staging budget=5000ms samples=[662, 106, 105]"
+          },
+          {
+            "name": "decorations",
+            "value": 111,
+            "unit": "ms",
+            "extra": "target=staging budget=60000ms samples=[14903, 111, 110]"
+          },
+          {
+            "name": "additions",
+            "value": 206,
+            "unit": "ms",
+            "extra": "target=staging budget=60000ms samples=[14746, 206, 113]"
+          },
+          {
+            "name": "work-text",
+            "value": 108,
+            "unit": "ms",
+            "extra": "target=staging budget=60000ms samples=[4026, 108, 108]"
           }
         ]
       }
