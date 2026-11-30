@@ -1,0 +1,50 @@
+scripts/lighthouse-summary.mjs
+  s_6e00cd0a4b2b67::t_a3c24ae61eda76 1-2,5-13,16-17,23-24,26,28-30,35-36
+.github/workflows/lighthouse-prod.yml
+  s_6e00cd0a4b2b67::t_b6f1cff43bce14 65,69-72
+  s_6e00cd0a4b2b67::t_a32f9fab614074 20,23-25
+  s_6e00cd0a4b2b67::t_2d645bf5c1784b 48
+  s_6e00cd0a4b2b67::t_21cb23926ed205 26
+scripts/lighthouse-latest-pages.mjs
+  s_6e00cd0a4b2b67::t_20299a88acbb38 3-5,7-13,29,31-32,34,37-38,40,42,44-45,47,52,67-73,76,79,83-85,88-89,183-184,193,195-196,219
+pages/shared/charts.js
+  s_6e00cd0a4b2b67::t_23b081ec8bdf9d 456,460-483
+scripts/lighthouse-runs.test.mjs
+  s_6e00cd0a4b2b67::t_275e100412486d 1-51
+package.json
+  s_6e00cd0a4b2b67::t_66ffc1237a9892 19-22
+.github/workflows/lighthouse.yml
+  s_6e00cd0a4b2b67::t_1c8a4423cb607a 84
+  s_6e00cd0a4b2b67::t_3d2330ee23c3b6 102,106-109
+  s_6e00cd0a4b2b67::t_e40b76d514c8e0 18,21-23
+  s_6e00cd0a4b2b67::t_e8a7d5fbc3fbf7 24
+.github/workflows/publish-bench-pages.yml
+  s_6e00cd0a4b2b67::t_1068a61dc3d5c3 3,15-18,21
+  s_6e00cd0a4b2b67::t_48a711a7befd52 22
+scripts/lighthouse-runs.mjs
+  s_6e00cd0a4b2b67::t_2114082bb62b61 1-99
+.github/workflows/publish-pages.yml
+  s_6e00cd0a4b2b67::t_5c8ae69175b85e 11-12,18-21,35-36
+scripts/publish-gh-pages.sh
+  s_6e00cd0a4b2b67::t_8f1a31be1827d2 1-75
+.github/workflows/a11y.yml
+  s_6e00cd0a4b2b67::t_f90a3496833187 17,20-22
+  s_6e00cd0a4b2b67::t_51f27d9136fcdd 111-113
+  s_6e00cd0a4b2b67::t_38f9b3edcfe4a2 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0749279e0c6e10ce3955c3df3727c89748c183e5",
+  "prompts": {},
+  "sessions": {
+    "s_6e00cd0a4b2b67": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2aaeb4bb-5642-4a88-bc1e-9fdabebc523f",
+        "model": "default"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
