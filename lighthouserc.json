@@ -19,7 +19,8 @@
       ],
       "numberOfRuns": 3,
       "settings": {
-        "maxWaitForLoad": 45000
+        "maxWaitForLoad": 45000,
+        "output": ["json", "html"]
       }
     },
     "assert": {

@@ -14,8 +14,12 @@ on:
     - cron: '30 5 * * 1'
 
 permissions:
-  # github-action-benchmark pushes the data series to gh-pages
+  # github-action-benchmark / publish-gh-pages push to gh-pages
   contents: write
+
+concurrency:
+  group: betmas-e2e-gh-pages
+  cancel-in-progress: false
 
 jobs:
   a11y:
@@ -98,6 +102,15 @@ jobs:
           comment-on-alert: false
           fail-on-alert: false
           summary-always: true
+
+      - name: Publish chart shells
+        if: always() && hashFiles('a11y-results.json') != ''
+        run: |
+          git fetch origin gh-pages
+          git worktree add gh-pages origin/gh-pages
+          bash scripts/publish-gh-pages.sh \
+            --dir gh-pages \
+            --message 'chore(pages): a11y chart shells'
 
       - name: Clean up stack
         if: always()

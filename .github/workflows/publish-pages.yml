@@ -1,0 +1,36 @@
+name: Publish report pages
+
+on:
+  workflow_call:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pages/**'
+      - 'scripts/lighthouse-latest-pages.mjs'
+      - 'scripts/lighthouse-runs.mjs'
+      - 'scripts/publish-gh-pages.sh'
+      - '.github/workflows/publish-pages.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: betmas-e2e-gh-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+
+      - name: Checkout gh-pages
+        uses: actions/checkout@v7
+        with:
+          ref: gh-pages
+          path: gh-pages
+
+      - name: Publish shells
+        run: bash scripts/publish-gh-pages.sh --dir gh-pages
