@@ -23,7 +23,9 @@ on:
       - .github/ci/docker-compose.ci-override.yml
   workflow_dispatch:
   schedule:
-    # After the container Cypress cron (23:30 UTC); data image often lands overnight.
+    # After container Cypress (23:30) and bibliography Zotero re-export
+    # (Mon 00:00). Weekly data bake is Mon 01:30 — same-day coverage may
+    # still see the previous app image until data+app republish.
     - cron: "0 1 * * *"
 
 jobs:
