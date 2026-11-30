@@ -34,6 +34,18 @@ npx cypress open --config baseUrl=http://localhost:8080/
 npm run test:container:open
 ```
 
+## Reports (GitHub Pages)
+
+Hub: [betamasaheft.github.io/betmas-e2e](https://betamasaheft.github.io/betmas-e2e/)
+
+| Family | Trends | Notes |
+|--------|--------|-------|
+| [Bench](https://betamasaheft.github.io/betmas-e2e/bench/) | [container](https://betamasaheft.github.io/betmas-e2e/bench/container/) · [production](https://betamasaheft.github.io/betmas-e2e/bench/production/) · [staging](https://betamasaheft.github.io/betmas-e2e/bench/staging/) | Slow-page TTFB |
+| [Lighthouse](https://betamasaheft.github.io/betmas-e2e/lighthouse/) | [container](https://betamasaheft.github.io/betmas-e2e/lighthouse/container/) · [production](https://betamasaheft.github.io/betmas-e2e/lighthouse/production/) | Plus [latest HTML](https://betamasaheft.github.io/betmas-e2e/lighthouse/container/latest/) (overwritten each run) |
+| [a11y](https://betamasaheft.github.io/betmas-e2e/a11y/) | [container](https://betamasaheft.github.io/betmas-e2e/a11y/container/) | axe-core violation counts |
+
+Chart HTML lives in `pages/` on `main` and is copied to `gh-pages` by `publish-pages.yml` (also after each benchmark / Lighthouse / a11y workflow).
+
 ## Active tags
 
 The suite uses `@cypress/grep` tags to keep container and production runs aligned without deleting tests.
@@ -87,16 +99,11 @@ Server-timing benchmarks for the known slow pages live in `cypress/e2e/08-perfor
 
 - **CI:** `.github/workflows/benchmark.yml` runs daily against the container and pushes the series to the `gh-pages` branch (`bench/container/`) via [github-action-benchmark](https://github.com/benchmark-action/github-action-benchmark); regressions >150% get a commit comment. A production baseline lives under `bench/production/` and is refreshed manually (`benchmark-prod.yml` via workflow dispatch) since production changes are infrequent. The staging environment (https://betamasaheft.awhamburg.de/) is the third target, runs daily at 02:30 UTC like the container (`benchmark-staging.yml`, series under `bench/staging/`, also dispatchable); it has no budgets of its own and uses the production ones.
 - **Local run:** `npm run bench:container` (against `localhost:8080`; `npm run bench:staging` for https://betamasaheft.awhamburg.de/); the results land in `benchmark-results.json` (gitignored, path overridable via `BENCHMARK_OUT`).
-- **Viewing the charts:** served via GitHub Pages —
-  [combined overlay](https://betamasaheft.github.io/betmas-e2e/bench/) (container teal, production orange; date axis, sample min–max band, budget dashed line).
-  [container only](https://betamasaheft.github.io/betmas-e2e/bench/container/). 
-  [production only](https://betamasaheft.github.io/betmas-e2e/bench/production/).
-  [staging only](https://betamasaheft.github.io/betmas-e2e/bench/staging/).
-  Chart HTML lives in `pages/bench/` on `main` and is copied to `gh-pages` by `publish-bench-pages.yml` (also after each benchmark workflow). The daily container series is capped at 90 points (`max-items-in-chart`).
+- **Viewing the charts:** see [Reports](#reports-github-pages). The daily container series is capped at 90 points (`max-items-in-chart`).
 
 ## Lighthouse
 
-Same structure as the benchmarks: `lighthouse.yml` audits ~14 pages (`lighthouserc.json`) against the container stack weekly (Mon 04:00 UTC) and on dispatch; `lighthouse-prod.yml` audits the same paths on production, **manual only**. It complements the TTFB benchmarks: Lighthouse gives up on the slow pages those cover. Assertions are warn-only. Each run produces a `lighthouse-reports-{container,production}` artifact (HTML + JSON per run), a job summary with scores and failing accessibility audits (`scripts/lighthouse-summary.mjs`), and a score trend on `gh-pages` under `lighthouse/{container,production}`.
+Same structure as the benchmarks: `lighthouse.yml` audits ~14 pages (`lighthouserc.json`) against the container stack weekly (Mon 04:00 UTC) and on dispatch; `lighthouse-prod.yml` audits the same paths on production, **manual only**. It complements the TTFB benchmarks: Lighthouse gives up on the slow pages those cover. Assertions are warn-only. Each run produces a `lighthouse-reports-{container,production}` artifact (HTML + JSON per run), a job summary with scores and failing accessibility audits (`scripts/lighthouse-summary.mjs`), a score trend on `gh-pages` under `lighthouse/{container,production}`, and overwrites `lighthouse/{env}/latest/` with the newest HTML (`scripts/lighthouse-latest-pages.mjs`).
 
 Run it locally (needs Chrome; set `CHROME_PATH` if it isn't found):
 
@@ -116,7 +123,7 @@ npm run a11y:container   # against http://localhost:8080/
 npm run a11y:prod
 ```
 
-Results land in `a11y-results.json` (github-action-benchmark format, value = violating nodes per page). `scripts/a11y-summary.mjs` turns that into a per-page and per-rule markdown table. `.github/workflows/a11y.yml` runs it weekly against the container stack (Mon 05:30 UTC) and on dispatch, publishing the summary, an `a11y-results` artifact and a trend on `gh-pages` under `a11y/container`. `@a11y` is excluded from the other test runs.
+Results land in `a11y-results.json` (github-action-benchmark format, value = violating nodes per page). `scripts/a11y-summary.mjs` turns that into a per-page and per-rule markdown table. `.github/workflows/a11y.yml` runs it weekly against the container stack (Mon 05:30 UTC) and on dispatch, publishing the summary, an `a11y-results` artifact and a custom chart trend on `gh-pages` under `a11y/container` (see [Reports](#reports-github-pages)). `@a11y` is excluded from the other test runs.
 
 ## Local code analysis (Codacy CLI)
 

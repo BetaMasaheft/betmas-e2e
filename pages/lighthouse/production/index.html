@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lighthouse — production</title>
+    <script>
+      ;(function () {
+        var t = localStorage.getItem('bench-theme')
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t)
+      })()
+    </script>
+    <link rel="stylesheet" href="../../shared/reports.css" />
+  </head>
+  <body>
+    <header>
+      <nav id="site-nav"></nav>
+      <h1 id="page-title">Lighthouse — production</h1>
+      <nav id="bench-nav" aria-label="Lighthouse views"></nav>
+      <p class="caption">
+        Median LHCI category scores (0–100). Click a point to open the commit.
+        <a href="./latest/">Latest HTML reports</a>.
+      </p>
+      <p class="caption"><span class="swatch swatch-production"></span>Production</p>
+      <div class="header-row">
+        <span class="small">Last update:</span>
+        <span id="last-update" class="small"></span>
+        <button type="button" class="theme-toggle" id="theme-toggle">Theme: auto</button>
+        <span class="spacer"></span>
+        <a class="small" href="https://github.com/BetaMasaheft/betmas-e2e">GitHub</a>
+      </div>
+    </header>
+    <main id="main"></main>
+    <footer>
+      <button type="button" id="dl-button">Download series JSON</button>
+      <span class="spacer"></span>
+      <span class="small">Powered by github-action-benchmark + custom charts</span>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns@3.0.0/dist/chartjs-adapter-date-fns.bundle.min.js"></script>
+    <script src="../../shared/site-nav.js"></script>
+    <script src="../../shared/charts.js"></script>
+    <script>
+      ReportsSiteNav.mount({ root: '../..', current: 'lighthouse' })
+      BenchCharts.mount({
+        title: 'Lighthouse — production',
+        currentHref: './',
+        valueFormat: 'score',
+        nav: [
+          { href: '../', label: 'Overview' },
+          { href: '../container/', label: 'Container' },
+          { href: './', label: 'Production' },
+          { href: './latest/', label: 'Latest HTML' }
+        ],
+        sources: [
+          { key: 'production', label: 'Production', url: './data.js', color: '#c2410c' }
+        ]
+      })
+    </script>
+  </body>
+</html>

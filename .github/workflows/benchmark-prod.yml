@@ -47,6 +47,6 @@ jobs:
 
   publish-pages:
     needs: bench
-    uses: ./.github/workflows/publish-bench-pages.yml
+    uses: ./.github/workflows/publish-pages.yml
     permissions:
       contents: write

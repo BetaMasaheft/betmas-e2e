@@ -160,6 +160,17 @@
     return ms + 'ms'
   }
 
+  function isNumericFormat (format) {
+    return format === 'number' || format === 'count' || format === 'score'
+  }
+
+  function formatValue (v, format) {
+    if (!isNumericFormat(format)) return formatDuration(v)
+    if (v == null) return ''
+    // Scores/counts are whole numbers on the axis; keep data labels compact.
+    return String(Math.round(Number(v)))
+  }
+
   function sourceShort (label) {
     if (label === 'Container') return 'C'
     if (label === 'Production') return 'P'
@@ -191,8 +202,30 @@
     return max
   }
 
-  function yScaleMax (observed) {
+  /** Duration headroom (~12%); may be fractional (ms). */
+  function yScaleMaxDuration (observed) {
     return observed > 0 ? observed * 1.12 : 1
+  }
+
+  /** Integer ceiling on a 1/2/5×10^n ladder so count axes never show float ticks. */
+  function yScaleMaxCount (observed) {
+    if (!(observed > 0)) return 1
+    const padded = observed * 1.12
+    const exp = Math.floor(Math.log10(padded))
+    const mag = Math.pow(10, exp)
+    const norm = padded / mag
+    let nice
+    if (norm <= 1) nice = 1
+    else if (norm <= 2) nice = 2
+    else if (norm <= 5) nice = 5
+    else nice = 10
+    return nice * mag
+  }
+
+  function yScaleMaxFor (observed, valueFormat) {
+    if (valueFormat === 'score') return 100
+    if (valueFormat === 'count' || valueFormat === 'number') return yScaleMaxCount(observed)
+    return yScaleMaxDuration(observed)
   }
 
   function withFittingBudgets (datasets, maxY) {
@@ -291,13 +324,19 @@
     return new Date(x).toISOString().replace('T', ' ').replace(/\.\d+Z$/, ' UTC')
   }
 
-  function tooltipLabel (ctx) {
+  function tooltipLabel (ctx, valueFormat) {
     if (ctx.dataset.label.indexOf(HIDDEN_PREFIX) === 0) return null
     const pts = ctx.dataset.metaPoints
     const pt = pts && pts[ctx.dataIndex]
-    const unit = (pt && pt.unit) || 'ms'
-    let line = ctx.dataset.label + ': ' + ctx.parsed.y + ' ' + unit
-    if (pt && pt.min !== pt.max) line += ' (samples ' + pt.min + '–' + pt.max + ')'
+    const formatted = formatValue(ctx.parsed.y, valueFormat)
+    let line = ctx.dataset.label + ': ' + formatted
+    if (!isNumericFormat(valueFormat)) {
+      const unit = (pt && pt.unit) || ''
+      if (unit && formatted.indexOf(unit) === -1) line += ' ' + unit
+    }
+    if (pt && pt.min !== pt.max) {
+      line += ' (samples ' + formatValue(pt.min, valueFormat) + '–' + formatValue(pt.max, valueFormat) + ')'
+    }
     return line
   }
 
@@ -323,7 +362,7 @@
     if (pt && pt.commit && pt.commit.url) window.open(pt.commit.url, '_blank')
   }
 
-  function renderGraph (parent, name, datasets, note) {
+  function renderGraph (parent, name, datasets, note, valueFormat) {
     const wrap = document.createElement('div')
     wrap.className = 'benchmark-chart-wrap'
     const heading = document.createElement('h2')
@@ -345,7 +384,8 @@
     wrap.appendChild(box)
     parent.appendChild(wrap)
 
-    const maxY = yScaleMax(dataMaxY(datasets))
+    const observed = dataMaxY(datasets)
+    const maxY = yScaleMaxFor(observed, valueFormat)
     const fitted = withFittingBudgets(datasets, maxY)
     const t = chartTheme()
     fitted.forEach(function (ds) {
@@ -354,6 +394,14 @@
         return { x: p.x, y: Math.min(p.y, maxY) }
       })
     })
+
+    const yTicks = {
+      maxTicksLimit: 4,
+      font: { size: 10 },
+      color: t.tick,
+      callback: function (value) { return formatValue(value, valueFormat) }
+    }
+    if (isNumericFormat(valueFormat)) yTicks.precision = 0
 
     return new Chart(canvas, {
       type: 'line',
@@ -375,7 +423,7 @@
             },
             callbacks: {
               title: tooltipTitle,
-              label: tooltipLabel,
+              label: function (ctx) { return tooltipLabel(ctx, valueFormat) },
               afterBody: tooltipAfterBody
             }
           }
@@ -390,12 +438,7 @@
           y: {
             beginAtZero: true,
             max: maxY,
-            ticks: {
-              maxTicksLimit: 4,
-              font: { size: 10 },
-              color: t.tick,
-              callback: function (value) { return formatDuration(value) }
-            },
+            ticks: yTicks,
             grid: { color: t.grid }
           }
         },
@@ -408,18 +451,43 @@
     bindThemeToggle()
     renderNav(opts.nav, opts.currentHref)
     document.getElementById('page-title').textContent = opts.title
+    const valueFormat = opts.valueFormat || 'duration'
 
-    return Promise.all(opts.sources.map(function (src) {
+    return Promise.allSettled(opts.sources.map(function (src) {
       return loadBenchmarkFile(src.url).then(function (data) {
         return { source: src, flat: flattenBenches(data) }
       })
-    })).then(function (loaded) {
+    })).then(function (results) {
+      const loaded = []
+      const errors = []
+      results.forEach(function (r, i) {
+        if (r.status === 'fulfilled') loaded.push(r.value)
+        else errors.push((opts.sources[i].label || opts.sources[i].url) + ': ' + r.reason)
+      })
+
+      const main = document.getElementById('main')
+      if (!loaded.length) {
+        const p = document.createElement('p')
+        p.textContent = 'Failed to load benchmark data' +
+          (errors.length ? ': ' + errors.join('; ') : '')
+        main.appendChild(p)
+        return
+      }
+
+      if (errors.length) {
+        const note = document.createElement('p')
+        note.className = 'caption'
+        note.textContent = 'Some series missing — ' + errors.join('; ')
+        main.appendChild(note)
+      }
+
       const last = Math.max.apply(null, loaded.map(function (l) {
         return l.flat.lastUpdate || 0
       }))
-      document.getElementById('last-update').textContent = last
-        ? new Date(last).toString()
-        : 'unknown'
+      const lastEl = document.getElementById('last-update')
+      if (lastEl) {
+        lastEl.textContent = last ? new Date(last).toString() : 'unknown'
+      }
 
       const names = []
       loaded.forEach(function (l) {
@@ -428,14 +496,15 @@
         })
       })
 
-      const main = document.getElementById('main')
       names.forEach(function (name) {
         const datasets = []
         loaded.forEach(function (l) {
           const pts = l.flat.byName.get(name)
           if (pts && pts.length) datasets.push.apply(datasets, seriesDatasets(l.source, pts))
         })
-        if (datasets.length) renderGraph(main, name, datasets, budgetNote(loaded, name))
+        if (datasets.length) {
+          renderGraph(main, name, datasets, budgetNote(loaded, name), valueFormat)
+        }
       })
 
       const dl = document.getElementById('dl-button')
@@ -464,13 +533,12 @@
           a.click()
         }
       }
-    }).catch(function (err) {
-      const main = document.getElementById('main')
-      const p = document.createElement('p')
-      p.textContent = 'Failed to load benchmark data: ' + err.message
-      main.appendChild(p)
     })
   }
 
-  global.BenchCharts = { mount: mount, parseExtra: parseExtra }
+  function mountThemeOnly () {
+    bindThemeToggle()
+  }
+
+  global.BenchCharts = { mount: mount, mountThemeOnly: mountThemeOnly, parseExtra: parseExtra }
 })(typeof window !== 'undefined' ? window : this)

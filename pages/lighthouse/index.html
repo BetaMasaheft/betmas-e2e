@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lighthouse reports</title>
+    <script>
+      ;(function () {
+        var t = localStorage.getItem('bench-theme')
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t)
+      })()
+    </script>
+    <link rel="stylesheet" href="../shared/reports.css" />
+  </head>
+  <body>
+    <header>
+      <nav id="site-nav"></nav>
+      <h1 id="page-title">Lighthouse</h1>
+      <p class="caption">
+        Category score trends (0–100, bigger is better) from LHCI. Each environment also keeps the
+        latest HTML report under <code>latest/</code>.
+      </p>
+      <div class="header-row">
+        <button type="button" class="theme-toggle" id="theme-toggle">Theme: auto</button>
+        <span class="spacer"></span>
+        <a class="small" href="https://github.com/BetaMasaheft/betmas-e2e">GitHub</a>
+      </div>
+    </header>
+    <main>
+      <ul class="hub-list">
+        <li>
+          <a href="./container/">Container trends</a>
+          <span class="desc">Weekly LHCI against the compose stack</span>
+        </li>
+        <li>
+          <a href="./container/latest/">Container latest HTML</a>
+          <span class="desc">Newest run (overwritten each audit)</span>
+        </li>
+        <li>
+          <a href="./production/">Production trends</a>
+          <span class="desc">Manual LHCI against betamasaheft.eu</span>
+        </li>
+        <li>
+          <a href="./production/latest/">Production latest HTML</a>
+          <span class="desc">Newest run (overwritten each audit)</span>
+        </li>
+      </ul>
+    </main>
+    <script src="../shared/site-nav.js"></script>
+    <script src="../shared/charts.js"></script>
+    <script>
+      ReportsSiteNav.mount({ root: '..', current: 'lighthouse' })
+      BenchCharts.mountThemeOnly()
+    </script>
+  </body>
+</html>

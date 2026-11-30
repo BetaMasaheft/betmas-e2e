@@ -15,8 +15,12 @@ on:
     - cron: '0 4 * * 1'
 
 permissions:
-  # github-acubuntu-24.04k pushes the data series to gh-pages
+  # github-action-benchmark / publish-gh-pages push to gh-pages
   contents: write
+
+concurrency:
+  group: betmas-e2e-gh-pages
+  cancel-in-progress: false
 
 jobs:
   lighthouse:
@@ -77,7 +81,7 @@ jobs:
 
       - name: Summarise scores
         if: always()
-        run: node scripts/lighthouse-summary.mjs .lighthouseci >> "$GITHUB_STEP_SUMMARY"
+        run: node scripts/lighthouse-summary.mjs .lighthouseci container >> "$GITHUB_STEP_SUMMARY"
 
       - name: Track scores on gh-pages
         uses: benchmark-action/github-action-benchmark@v1
@@ -93,6 +97,16 @@ jobs:
           comment-on-alert: false
           fail-on-alert: false
           summary-always: true
+
+      - name: Publish chart shells + latest HTML
+        if: always() && hashFiles('.lighthouseci/lhr-*.json') != ''
+        run: |
+          git fetch origin gh-pages
+          git worktree add gh-pages origin/gh-pages
+          bash scripts/publish-gh-pages.sh \
+            --dir gh-pages \
+            --latest .lighthouseci container \
+            --message 'chore(pages): lighthouse container charts + latest HTML'
 
       - name: Clean up stack
         if: always()
