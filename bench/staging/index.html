@@ -5,15 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Staging slow pages</title>
     <script>
-      (function () {
+      ;(function () {
         var t = localStorage.getItem('bench-theme')
         if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t)
       })()
     </script>
-    <link rel="stylesheet" href="../bench.css" />
+    <link rel="stylesheet" href="../../shared/reports.css" />
   </head>
   <body>
     <header>
+      <nav id="site-nav"></nav>
       <h1 id="page-title">Staging slow pages</h1>
       <nav id="bench-nav" aria-label="Benchmark views"></nav>
       <p class="caption">
@@ -39,8 +40,10 @@
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns@3.0.0/dist/chartjs-adapter-date-fns.bundle.min.js"></script>
-    <script src="../charts.js"></script>
+    <script src="../../shared/site-nav.js"></script>
+    <script src="../../shared/charts.js"></script>
     <script>
+      ReportsSiteNav.mount({ root: '../..', current: 'bench' })
       BenchCharts.mount({
         title: 'Staging slow pages',
         currentHref: './',
