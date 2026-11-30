@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>/simpleSearch.html — Lighthouse latest</title>
+  <script>
+    ;(function () {
+      var t = localStorage.getItem('bench-theme')
+      if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t)
+    })()
+  </script>
+  <link rel="stylesheet" href="../../../shared/reports.css" />
+</head>
+<body class="page-latest">
+  <header>
+    <nav id="site-nav"></nav>
+    <h1 id="page-title"><code>/simpleSearch.html</code></h1>
+    <nav id="bench-nav" aria-label="Lighthouse views"><a href="../../">Overview</a><a href="../">Trends</a><a href="./" aria-current="page">Latest</a></nav>
+    <p class="caption">http://localhost:8080/simpleSearch.html</p>
+    <div class="header-row">
+      <button type="button" class="theme-toggle" id="theme-toggle">Theme: auto</button>
+      <span class="spacer"></span>
+      <a class="small" href="https://github.com/BetaMasaheft/betmas-e2e">GitHub</a>
+    </div>
+  </header>
+  <main>
+    <p class="caption"><a href="./">← all pages</a> · <a href="../">trends</a></p>
+    <div class="score-gauges" role="group" aria-label="Lighthouse category scores">
+    <div class="score-gauge-wrap">
+      <svg class="score-gauge-svg" data-level="average" viewBox="0 0 36 36" role="img" aria-label="performance 84">
+        <path class="track" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <path class="arc" stroke-dasharray="84, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <text class="value" x="18" y="18" dominant-baseline="central">84</text>
+      </svg>
+      <div class="score-gauge-label">Perf</div>
+    </div>
+    <div class="score-gauge-wrap">
+      <svg class="score-gauge-svg" data-level="average" viewBox="0 0 36 36" role="img" aria-label="accessibility 88">
+        <path class="track" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <path class="arc" stroke-dasharray="88, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <text class="value" x="18" y="18" dominant-baseline="central">88</text>
+      </svg>
+      <div class="score-gauge-label">a11y</div>
+    </div>
+    <div class="score-gauge-wrap">
+      <svg class="score-gauge-svg" data-level="pass" viewBox="0 0 36 36" role="img" aria-label="best-practices 96">
+        <path class="track" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <path class="arc" stroke-dasharray="96, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <text class="value" x="18" y="18" dominant-baseline="central">96</text>
+      </svg>
+      <div class="score-gauge-label">BP</div>
+    </div>
+    <div class="score-gauge-wrap">
+      <svg class="score-gauge-svg" data-level="average" viewBox="0 0 36 36" role="img" aria-label="seo 54">
+        <path class="track" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <path class="arc" stroke-dasharray="54, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <text class="value" x="18" y="18" dominant-baseline="central">54</text>
+      </svg>
+      <div class="score-gauge-label">SEO</div>
+    </div>
+  </div>
+    <h2>Failing accessibility audits</h2>
+    <ul class="latest-fail-list"><li><code>aria-allowed-role</code> — Uses ARIA roles on incompatible elements (1)</li><li><code>button-name</code> — Buttons do not have an accessible name (1)</li><li><code>html-has-lang</code> — `&lt;html&gt;` element does not have a `[lang]` attribute (1)</li></ul>
+    <p class="latest-full-report"><a href="simpleSearch.report.html">Open full Lighthouse HTML report</a></p>
+  </main>
+  <script src="../../../shared/site-nav.js"></script>
+  <script src="../../../shared/charts.js"></script>
+  <script>
+    ReportsSiteNav.mount({ root: '../../..', current: 'lighthouse' })
+    BenchCharts.mountThemeOnly()
+  </script>
+</body>
+</html>

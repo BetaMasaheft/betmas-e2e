@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>/manuscripts/ESap028/main — Lighthouse latest</title>
+  <script>
+    ;(function () {
+      var t = localStorage.getItem('bench-theme')
+      if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t)
+    })()
+  </script>
+  <link rel="stylesheet" href="../../../shared/reports.css" />
+</head>
+<body class="page-latest">
+  <header>
+    <nav id="site-nav"></nav>
+    <h1 id="page-title"><code>/manuscripts/ESap028/main</code></h1>
+    <nav id="bench-nav" aria-label="Lighthouse views"><a href="../../">Overview</a><a href="../">Trends</a><a href="./" aria-current="page">Latest</a></nav>
+    <p class="caption">http://localhost:8080/manuscripts/ESap028/main</p>
+    <div class="header-row">
+      <button type="button" class="theme-toggle" id="theme-toggle">Theme: auto</button>
+      <span class="spacer"></span>
+      <a class="small" href="https://github.com/BetaMasaheft/betmas-e2e">GitHub</a>
+    </div>
+  </header>
+  <main>
+    <p class="caption"><a href="./">← all pages</a> · <a href="../">trends</a></p>
+    <div class="score-gauges" role="group" aria-label="Lighthouse category scores">
+    <div class="score-gauge-wrap">
+      <svg class="score-gauge-svg" data-level="fail" viewBox="0 0 36 36" role="img" aria-label="performance 42">
+        <path class="track" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <path class="arc" stroke-dasharray="42, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <text class="value" x="18" y="18" dominant-baseline="central">42</text>
+      </svg>
+      <div class="score-gauge-label">Perf</div>
+    </div>
+    <div class="score-gauge-wrap">
+      <svg class="score-gauge-svg" data-level="average" viewBox="0 0 36 36" role="img" aria-label="accessibility 68">
+        <path class="track" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <path class="arc" stroke-dasharray="68, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <text class="value" x="18" y="18" dominant-baseline="central">68</text>
+      </svg>
+      <div class="score-gauge-label">a11y</div>
+    </div>
+    <div class="score-gauge-wrap">
+      <svg class="score-gauge-svg" data-level="pass" viewBox="0 0 36 36" role="img" aria-label="best-practices 100">
+        <path class="track" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <path class="arc" stroke-dasharray="100, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <text class="value" x="18" y="18" dominant-baseline="central">100</text>
+      </svg>
+      <div class="score-gauge-label">BP</div>
+    </div>
+    <div class="score-gauge-wrap">
+      <svg class="score-gauge-svg" data-level="average" viewBox="0 0 36 36" role="img" aria-label="seo 58">
+        <path class="track" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <path class="arc" stroke-dasharray="58, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <text class="value" x="18" y="18" dominant-baseline="central">58</text>
+      </svg>
+      <div class="score-gauge-label">SEO</div>
+    </div>
+  </div>
+    <h2>Failing accessibility audits</h2>
+    <ul class="latest-fail-list"><li><code>color-contrast</code> — Background and foreground colors do not have a sufficient contrast ratio. (12)</li><li><code>heading-order</code> — Heading elements are not in a sequentially-descending order (1)</li><li><code>html-has-lang</code> — `&lt;html&gt;` element does not have a `[lang]` attribute (1)</li><li><code>link-name</code> — Links do not have a discernible name (3)</li><li><code>list</code> — Lists do not contain only `&lt;li&gt;` elements and script supporting elements (`&lt;script&gt;` and `&lt;template&gt;`). (1)</li><li><code>listitem</code> — List items (`&lt;li&gt;`) are not contained within `&lt;ul&gt;`, `&lt;ol&gt;` or `&lt;menu&gt;` parent elements. (2)</li><li><code>select-name</code> — Select elements do not have associated label elements. (1)</li></ul>
+    <p class="latest-full-report"><a href="manuscripts__ESap028__main.report.html">Open full Lighthouse HTML report</a></p>
+  </main>
+  <script src="../../../shared/site-nav.js"></script>
+  <script src="../../../shared/charts.js"></script>
+  <script>
+    ReportsSiteNav.mount({ root: '../../..', current: 'lighthouse' })
+    BenchCharts.mountThemeOnly()
+  </script>
+</body>
+</html>
