@@ -1,0 +1,53 @@
+pages/shared/charts.js
+  s_6e00cd0a4b2b67::t_4e6c58f3f4a364 333
+  s_6e00cd0a4b2b67::t_7d3b9f702dd567 163-166,168-171
+  s_6e00cd0a4b2b67::t_fc6f3b19fe08a1 388,398-405,441
+  s_6e00cd0a4b2b67::t_da05328cf3a647 205-206,210-229
+  s_6e00cd0a4b2b67::t_3f6a45bea9f02e 230
+  s_6e00cd0a4b2b67::t_5a4c2c6e52215d 387
+pages/bench/charts.js
+  s_b9450a356bc06f::t_57d5fc557efbd4 387-388
+  s_6e00cd0a4b2b67::t_889af348cff6ce 163-166,168-171,205-206,210-230,333,398-405,441
+pages/shared/reports.css
+  s_6e00cd0a4b2b67::t_1c570ee23d188e 289-290,297,301,308
+  s_6e00cd0a4b2b67::t_a81b111358d590 286,292
+  s_6e00cd0a4b2b67::t_1ce19236b6a8e4 278,285,287-288,291,293-296,298-300,302-303,307,311
+  s_6e00cd0a4b2b67::t_b5b8b906357020 229-277,279-284,309-310,317-333
+  s_6e00cd0a4b2b67::t_23b75ff2765bfd 304-306,312-316
+pages/lighthouse/production/index.html
+  s_6e00cd0a4b2b67::t_b1faea895263c4 48
+pages/a11y/container/index.html
+  s_6e00cd0a4b2b67::t_cceba8354f16eb 47
+scripts/lighthouse-latest-pages.mjs
+  s_6e00cd0a4b2b67::t_7b82147f7f9ffa 7
+  s_6e00cd0a4b2b67::t_b6aecd9d43ab3a 132-133,136,140-142,148
+  s_6e00cd0a4b2b67::t_4a45be036840e7 139
+  s_6e00cd0a4b2b67::t_86b4411dfd405a 134-135,137-138
+  s_6e00cd0a4b2b67::t_be8fc25b16b5af 4-5,16-21,23-24,29,33-42,66,74-76,80,83-95,106-113,122-131,143-147,149-156,162-169,171-191,197-230,232-249
+pages/lighthouse/container/index.html
+  s_6e00cd0a4b2b67::t_6f5822f84fb49c 48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7b16220f53e35cb704cf8e5335a9d1a6689003cf",
+  "prompts": {},
+  "sessions": {
+    "s_6e00cd0a4b2b67": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2aaeb4bb-5642-4a88-bc1e-9fdabebc523f",
+        "model": "default"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    },
+    "s_b9450a356bc06f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1bd97766-acd4-49d3-bb31-b1719f9da3e6",
+        "model": "default"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
