@@ -1,0 +1,25 @@
+.github/workflows/bibl-coverage.yml
+  s_b9450a356bc06f::t_b3b3dffe52340c 1-83
+scripts/check-bibl-coverage.sh
+  s_b9450a356bc06f::t_43454780aceb7b 8-10
+.github/workflows/test-container.yml
+  s_b9450a356bc06f::t_a44ec36509d01d 95-97
+README.md
+  s_b9450a356bc06f::t_93b81f6b3806ad 4,7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f1ebe56605766ed6b3c5f3cf141c25312fa36dcf",
+  "prompts": {},
+  "sessions": {
+    "s_b9450a356bc06f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1bd97766-acd4-49d3-bb31-b1719f9da3e6",
+        "model": "default"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
