@@ -1,0 +1,119 @@
+.github/workflows/lighthouse-prod.yml
+  s_b9450a356bc06f::t_b20bc3264f1ba0 59-76
+pages/shared/reports.css
+  s_b9450a356bc06f::t_ff6d6eae5a39f2 19,41,61,68,74-75,81,90,95,98,106,109,114,117,120,123,128,134-173,180,183,186,189,192,195,202,204-205,207,211,213,216,219,221,223-225,228
+  s_b9450a356bc06f::t_c3c08c6da90f87 16-18
+  s_b9450a356bc06f::t_8c25423625f588 20-22,38-40
+  s_b9450a356bc06f::t_83141177eba759 42-44,58-60
+  s_b9450a356bc06f::t_0f68c2b9e786c9 62-67
+  s_b9450a356bc06f::t_dfa0ac125ad162 69-73
+  s_b9450a356bc06f::t_5cc944889068ba 76-80
+  s_b9450a356bc06f::t_3d701a9e6e1d71 82-84,87-89
+  s_b9450a356bc06f::t_aa91c9b335edc8 91-94
+  s_b9450a356bc06f::t_b6bebca193f28e 96-97
+  s_b9450a356bc06f::t_1adcdae9b013ea 99-101,103-105
+  s_b9450a356bc06f::t_94a0513a9cdf64 107-108
+  s_b9450a356bc06f::t_b1ec9da042b89c 110-113
+  s_b9450a356bc06f::t_dcf74196562df9 115-116
+  s_b9450a356bc06f::t_271f8aa7a85e25 118-119
+  s_b9450a356bc06f::t_2ff996203d259e 121-122
+  s_b9450a356bc06f::t_d6748a827b80c6 124-127
+  s_b9450a356bc06f::t_53379d9161d309 129-133
+  s_b9450a356bc06f::t_5d7f65676dbb9e 174-179
+  s_b9450a356bc06f::t_d990efc53badc2 181-182
+  s_b9450a356bc06f::t_6db6e180ba952a 184-185
+  s_b9450a356bc06f::t_03d0879b6e6cb8 187-188
+  s_b9450a356bc06f::t_fbebe1bf903b2f 190-191
+  s_b9450a356bc06f::t_2c2c2a677ed761 193-194
+  s_b9450a356bc06f::t_7f00e49c143242 196-201
+  s_b9450a356bc06f::t_ae8c091c4bafdf 203
+  s_b9450a356bc06f::t_7e485e2ab7f58b 206
+  s_b9450a356bc06f::t_9d531dd5462df8 208-210
+  s_b9450a356bc06f::t_da34bf0f14c238 212
+  s_b9450a356bc06f::t_89be0d86482017 214-215
+  s_b9450a356bc06f::t_a49ca135516b20 217-218
+  s_b9450a356bc06f::t_091a7796f2c946 220
+  s_b9450a356bc06f::t_8d682785b0af09 222
+  s_b9450a356bc06f::t_485fa03fc2cc37 226-227
+  s_b9450a356bc06f::t_9abe882c1d147f 1-15,23-37,45-57,85-86,102
+docs/superpowers/specs/2026-11-30-pages-reports-hub-design.md
+  s_b9450a356bc06f::t_6662a7cfb5d224 1-32
+pages/index.html
+  s_b9450a356bc06f::t_65940fd6e43d45 1-48,50-52
+  s_b9450a356bc06f::t_84d1c3751f0f39 49
+.github/workflows/lighthouse.yml
+  s_b9450a356bc06f::t_893e888006910c 97-114
+pages/lighthouse/index.html
+  s_b9450a356bc06f::t_bd369c3fc742d3 1-56
+pages/bench/production/index.html
+  s_b9450a356bc06f::t_8d2ae38ca930d2 8,13,17,43-44,46
+.github/workflows/a11y.yml
+  s_b9450a356bc06f::t_c06688ae03068b 102-118
+.github/workflows/publish-pages.yml
+  s_b9450a356bc06f::t_8b88c5afb66bcc 1-43
+pages/lighthouse/container/index.html
+  s_b9450a356bc06f::t_fea5ede2389db4 1-61
+pages/a11y/container/index.html
+  s_b9450a356bc06f::t_af2e26c7bb7333 1-58
+scripts/lighthouse-latest-pages.mjs
+  s_b9450a356bc06f::t_dcb8767f2a9ece 4
+  s_b9450a356bc06f::t_5b8ea2ce5484af 31-33
+  s_b9450a356bc06f::t_2e4846df0c0b19 1-3,5-30,34-161
+pages/publish.sh
+  s_b9450a356bc06f::t_d6376b5471cf83 1-34
+pages/bench/container/index.html
+  s_b9450a356bc06f::t_e610d50134e6cd 8,13,17,43-44,46
+pages/shared/site-nav.js
+  s_b9450a356bc06f::t_bf1657ab9b2f3f 1-22
+.github/workflows/benchmark-staging.yml
+  s_b9450a356bc06f::t_af146738fe15d3 50
+docs/superpowers/plans/2026-11-30-pages-reports-hub.md
+  s_b9450a356bc06f::t_48a2c4927e1cf1 1-18
+.github/workflows/benchmark-prod.yml
+  s_b9450a356bc06f::t_fc34f8c887ce8a 50
+README.md
+  s_b9450a356bc06f::t_c537184f1c67c6 37-48
+  s_b9450a356bc06f::t_bf0d3f11aeaacb 102,106
+  s_b9450a356bc06f::t_7e177d9fa34258 126
+.github/workflows/publish-bench-pages.yml
+  s_b9450a356bc06f::t_fed3b7c6474a3a 10
+  s_b9450a356bc06f::t_089326426c1a6d 3,29-30,37,39,42
+pages/a11y/index.html
+  s_b9450a356bc06f::t_f878921d2e7cdb 1-44
+pages/bench/index.html
+  s_b9450a356bc06f::t_3c47f4ca1bb56f 8,13,17,47-48,50
+pages/bench/staging/index.html
+  s_b9450a356bc06f::t_4c73e6be7390d5 8,13,17,43-44,46
+pages/bench/charts.js
+  s_b9450a356bc06f::t_e686e715dd4f02 299,303-311
+  s_b9450a356bc06f::t_b217b254612268 337,389,408,422,432-435,451-453,490-494
+  s_b9450a356bc06f::t_1b93fa76edf6e9 163-167
+pages/bench/publish.sh
+  s_b9450a356bc06f::t_4f78d73bfb31e4 2,4
+lighthouserc.json
+  s_b9450a356bc06f::t_0d9072f9d591ec 22-23
+.github/workflows/benchmark.yml
+  s_b9450a356bc06f::t_5bbb2c0690f51a 93
+pages/lighthouse/production/index.html
+  s_b9450a356bc06f::t_13ac60ca4826df 1-61
+pages/bench/bench.css
+  s_b9450a356bc06f::t_30959d481abe06 135-137,142-144,149-173
+pages/shared/charts.js
+  s_b9450a356bc06f::t_3fcf42ee41e3e0 1-495
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "52ca0bdb3f6d8a8e0e2f37d16229840005fd61b7",
+  "prompts": {},
+  "sessions": {
+    "s_b9450a356bc06f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1bd97766-acd4-49d3-bb31-b1719f9da3e6",
+        "model": "default"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
