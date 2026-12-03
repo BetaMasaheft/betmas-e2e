@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796154022557,
+  "lastUpdate": 1796258841934,
   "repoUrl": "https://github.com/BetaMasaheft/betmas-e2e",
   "entries": {
     "Staging slow pages": [
@@ -2964,6 +2964,82 @@ window.BENCHMARK_DATA = {
             "value": 111,
             "unit": "ms",
             "extra": "target=staging budget=60000ms samples=[3605, 111, 108]"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Duncan Paterson",
+            "username": "duncdrum",
+            "email": "duncdrum@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "628296ba3814a6848d1b45628c49af67bea26226",
+          "message": "feat(pages): unify GitHub Pages reports hub (#143)\n\nShared chrome and link-index hub for Bench, Lighthouse, and a11y; score/count chart scales; themed latest LH pages with median-aligned scores and DRY gh-pages publish.\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
+          "timestamp": "2026-11-30T12:03:50Z",
+          "url": "https://github.com/BetaMasaheft/betmas-e2e/commit/628296ba3814a6848d1b45628c49af67bea26226"
+        },
+        "date": 1796258840554,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "catalog-hp1-smoke",
+            "value": 8737,
+            "unit": "ms",
+            "extra": "target=staging stat=p95 budget=30000ms samples=[8737, 447, 444]"
+          },
+          {
+            "name": "catalog-hp2-institutions",
+            "value": 944,
+            "unit": "ms",
+            "extra": "target=staging stat=p95 budget=10000ms samples=[643, 620, 944]"
+          },
+          {
+            "name": "catalog-hp4-bibliography",
+            "value": 3677,
+            "unit": "ms",
+            "extra": "target=staging stat=p95 budget=30000ms samples=[3677, 444, 438]"
+          },
+          {
+            "name": "newsearch-mss-filter",
+            "value": 290,
+            "unit": "ms",
+            "extra": "target=staging budget=30000ms samples=[5533, 290, 154]"
+          },
+          {
+            "name": "manuscripts-browse",
+            "value": 289,
+            "unit": "ms",
+            "extra": "target=staging budget=10000ms samples=[1831, 289, 157]"
+          },
+          {
+            "name": "catalogues-list",
+            "value": 147,
+            "unit": "ms",
+            "extra": "target=staging budget=5000ms samples=[676, 147, 147]"
+          },
+          {
+            "name": "decorations",
+            "value": 152,
+            "unit": "ms",
+            "extra": "target=staging budget=60000ms samples=[15638, 152, 152]"
+          },
+          {
+            "name": "additions",
+            "value": 291,
+            "unit": "ms",
+            "extra": "target=staging budget=60000ms samples=[14620, 291, 156]"
+          },
+          {
+            "name": "work-text",
+            "value": 151,
+            "unit": "ms",
+            "extra": "target=staging budget=60000ms samples=[3934, 151, 150]"
           }
         ]
       }
