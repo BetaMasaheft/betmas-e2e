@@ -1,66 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796259571899,
+  "lastUpdate": 1796355238446,
   "repoUrl": "https://github.com/BetaMasaheft/betmas-e2e",
   "entries": {
     "Container slow pages": [
-      {
-        "commit": {
-          "author": {
-            "name": "dependabot[bot]",
-            "username": "dependabot[bot]",
-            "email": "49699333+dependabot[bot]@users.noreply.github.com"
-          },
-          "committer": {
-            "name": "GitHub",
-            "username": "web-flow",
-            "email": "noreply@github.com"
-          },
-          "id": "977c8e6a7e309e01b030a04ad2f135f012b658f0",
-          "message": "chore(deps-dev): bump cypress from 15.18.1 to 15.20.1 (#84)\n\nBumps [cypress](https://github.com/cypress-io/cypress) from 15.18.1 to 15.20.1.\n- [Release notes](https://github.com/cypress-io/cypress/releases)\n- [Changelog](https://github.com/cypress-io/cypress/blob/develop/CHANGELOG.md)\n- [Commits](https://github.com/cypress-io/cypress/compare/v15.18.1...v15.20.1)\n\n---\nupdated-dependencies:\n- dependency-name: cypress\n  dependency-version: 15.20.1\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
-          "timestamp": "2026-08-17T10:40:31Z",
-          "url": "https://github.com/BetaMasaheft/betmas-e2e/commit/977c8e6a7e309e01b030a04ad2f135f012b658f0"
-        },
-        "date": 1787283261566,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "newsearch-mss-filter",
-            "value": 3434,
-            "unit": "ms",
-            "extra": "target=container budget=25000ms samples=[5012, 3434, 3149]"
-          },
-          {
-            "name": "manuscripts-browse",
-            "value": 1094,
-            "unit": "ms",
-            "extra": "target=container budget=10000ms samples=[3631, 995, 1094]"
-          },
-          {
-            "name": "catalogues-list",
-            "value": 476,
-            "unit": "ms",
-            "extra": "target=container budget=5000ms samples=[774, 382, 476]"
-          },
-          {
-            "name": "decorations",
-            "value": 9910,
-            "unit": "ms",
-            "extra": "target=container budget=60000ms samples=[14963, 9910, 9664]"
-          },
-          {
-            "name": "additions",
-            "value": 12208,
-            "unit": "ms",
-            "extra": "target=container budget=60000ms samples=[14319, 12208, 12093]"
-          },
-          {
-            "name": "work-text",
-            "value": 3303,
-            "unit": "ms",
-            "extra": "target=container budget=20000ms samples=[5119, 3285, 3303]"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -6066,6 +6008,82 @@ window.BENCHMARK_DATA = {
             "value": 18,
             "unit": "ms",
             "extra": "target=container budget=20000ms samples=[3283, 5, 18]"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Duncan Paterson",
+            "username": "duncdrum",
+            "email": "duncdrum@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "628296ba3814a6848d1b45628c49af67bea26226",
+          "message": "feat(pages): unify GitHub Pages reports hub (#143)\n\nShared chrome and link-index hub for Bench, Lighthouse, and a11y; score/count chart scales; themed latest LH pages with median-aligned scores and DRY gh-pages publish.\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
+          "timestamp": "2026-11-30T12:03:50Z",
+          "url": "https://github.com/BetaMasaheft/betmas-e2e/commit/628296ba3814a6848d1b45628c49af67bea26226"
+        },
+        "date": 1796355237709,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "catalog-hp1-smoke",
+            "value": 18781,
+            "unit": "ms",
+            "extra": "target=container stat=p95 budget=30000ms samples=[18781, 11, 20]"
+          },
+          {
+            "name": "catalog-hp2-institutions",
+            "value": 5734,
+            "unit": "ms",
+            "extra": "target=container stat=p95 budget=10000ms samples=[5734, 404, 332]"
+          },
+          {
+            "name": "catalog-hp4-bibliography",
+            "value": 5836,
+            "unit": "ms",
+            "extra": "target=container stat=p95 budget=30000ms samples=[5836, 9, 7]"
+          },
+          {
+            "name": "newsearch-mss-filter",
+            "value": 34,
+            "unit": "ms",
+            "extra": "target=container budget=25000ms samples=[6299, 24, 34]"
+          },
+          {
+            "name": "manuscripts-browse",
+            "value": 16,
+            "unit": "ms",
+            "extra": "target=container budget=10000ms samples=[1518, 16, 9]"
+          },
+          {
+            "name": "catalogues-list",
+            "value": 3,
+            "unit": "ms",
+            "extra": "target=container budget=5000ms samples=[743, 2, 3]"
+          },
+          {
+            "name": "decorations",
+            "value": 21,
+            "unit": "ms",
+            "extra": "target=container budget=60000ms samples=[14331, 21, 7]"
+          },
+          {
+            "name": "additions",
+            "value": 18,
+            "unit": "ms",
+            "extra": "target=container budget=60000ms samples=[11697, 14, 18]"
+          },
+          {
+            "name": "work-text",
+            "value": 7,
+            "unit": "ms",
+            "extra": "target=container budget=20000ms samples=[3647, 5, 7]"
           }
         ]
       }
