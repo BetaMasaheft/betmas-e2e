@@ -1,0 +1,32 @@
+.github/workflows/test-container.yml
+  s_6e00cd0a4b2b67::t_de27403fe284ad 80-82,87
+scripts/provision-test-users.sh
+  s_6e00cd0a4b2b67::t_400f27f627ce05 1-32,38-55
+  s_6e00cd0a4b2b67::t_c0e64a82f73bd5 33-37
+.github/workflows/bibl-coverage.yml
+  s_6e00cd0a4b2b67::t_9c4ad4af92d4ce 69-70
+scripts/exist-client-query.sh
+  s_6e00cd0a4b2b67::t_b2ce7b0138e752 50-51
+  s_6e00cd0a4b2b67::t_6d6b1bb5ee2431 37-40,42-49
+  s_6e00cd0a4b2b67::t_cdad7b4ea1b24e 1-36,41,52-53
+.github/ci/docker-compose.ci-override.yml
+  s_6e00cd0a4b2b67::t_4e448d6f89b750 2-4
+scripts/check-bibl-coverage.sh
+  s_6e00cd0a4b2b67::t_9ea044144142a3 3-6,9-12,17-18,22-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6ed10ae6474ff6c6f6f0b317cef1821c45414c73",
+  "prompts": {},
+  "sessions": {
+    "s_6e00cd0a4b2b67": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2aaeb4bb-5642-4a88-bc1e-9fdabebc523f",
+        "model": "default"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
