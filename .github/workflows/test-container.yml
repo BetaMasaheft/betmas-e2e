@@ -77,20 +77,14 @@ jobs:
       # specs log in with. Editors membership is required for the personal
       # page and newentry form (nav.xqm); Dillmann accounts use the
       # Cataloguers primary group (Dillmann accounts/createaccount.xql).
-      # Goes straight to the eXist container (host port 8081, see the CI
-      # override) since nginx doesn't route /exist/rest/db.
-      # Note: a single quote in a secret would break the XQuery string literal.
+      # After BetMas#287, REST ?_query=… returns 403 — provision via the
+      # in-container Java client (scripts/provision-test-users.sh), same
+      # shape as BetMas bats. Host :8081 remains for optional xst/debug.
       - name: Provision test users
         env:
           CYPRESS_PASSWORD_CATALOGUER: ${{ secrets.CYPRESS_PASSWORD_CATALOGUER }}
           CYPRESS_PASSWORD_LEXICOGRAPHER: ${{ secrets.CYPRESS_PASSWORD_LEXICOGRAPHER }}
-        run: |
-          curl -sf -u admin: -G http://localhost:8081/exist/rest/db \
-            --data-urlencode "_query=if (sm:user-exists('JinntecCatalogue')) then 'user exists' else (sm:create-account('JinntecCatalogue', '${CYPRESS_PASSWORD_CATALOGUER}', 'Cataloguers'), sm:add-group-member('Editors', 'JinntecCatalogue'), 'user created')" \
-            --data-urlencode "_wrap=no"
-          curl -sf -u admin: -G http://localhost:8081/exist/rest/db \
-            --data-urlencode "_query=if (sm:user-exists('JinntecLexicon')) then 'user exists' else (sm:create-account('JinntecLexicon', '${CYPRESS_PASSWORD_LEXICOGRAPHER}', 'Cataloguers'), 'user created')" \
-            --data-urlencode "_wrap=no"
+        run: ./scripts/provision-test-users.sh
 
       # Bibliography bm: coverage lives in bibl-coverage.yml (own workflow)
       # so a Zotero/export lag does not fail Cypress, and UI flakes do not

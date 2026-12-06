@@ -1,23 +1,26 @@
 #!/usr/bin/env bash
 set -euo pipefail
-# Usage:
-#   EXIST_REST=http://localhost:8081/exist/rest/db ./scripts/check-bibl-coverage.sh
+# Usage (CI / local compose stack with betmas up):
+#   ./scripts/check-bibl-coverage.sh
+#   BETMAS_COMPOSE=../BetMas/docker-compose.yml ./scripts/check-bibl-coverage.sh
+#
 # Queries eXist for distinct expanded bm: ptrs, EthioStudies @tag values, and
 # exception @bm; fails if any ptr is in neither set.
-# Fail closed: any curl/REST failure exits non-zero.
+# Fail closed: any client/query failure exits non-zero.
+#
+# After BetMas#287, REST ?_query=… is 403 — queries go through
+# scripts/exist-client-query.sh (in-container Java client).
 #
 # CI entrypoint: .github/workflows/bibl-coverage.yml (not Test against Container).
 # Offline twin: expanded/scripts/ci/check-bibl-ptrs.sh — keep allowlist semantics aligned.
 
-EXIST_REST="${EXIST_REST:-http://localhost:8081/exist/rest/db}"
-AUTH="${EXIST_AUTH:-admin:}"
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+QUERY_SH="$ROOT/scripts/exist-client-query.sh"
 
 query() {
   local label="$1" xq="$2" out
-  if ! out=$(curl -sf -u "$AUTH" -G "$EXIST_REST" \
-    --data-urlencode "_query=$xq" \
-    --data-urlencode "_wrap=no"); then
-    printf 'bibl coverage: %s REST query failed (EXIST_REST=%s)\n' "$label" "$EXIST_REST" >&2
+  if ! out="$("$QUERY_SH" "$xq")"; then
+    printf 'bibl coverage: %s client query failed\n' "$label" >&2
     exit 1
   fi
   printf '%s' "$out"

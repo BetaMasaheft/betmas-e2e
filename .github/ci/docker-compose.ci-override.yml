@@ -1,7 +1,7 @@
 # CI-only overlay on top of BetMas's canonical docker-compose.yml. nginx is
-# the stack's sole public entry point by design (#130) - this adds a host
-# port straight to the eXist container so the workflow can provision test
-# users over the REST API, which nginx doesn't route.
+# the stack's sole public entry point by design (#130). Host :8081 is a
+# direct Jetty publish for local xst/debug; provisioning and bibl coverage
+# use the in-container Java client after BetMas#287 (REST ?_query=… → 403).
 services:
   betmas:
     ports:

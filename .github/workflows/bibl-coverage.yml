@@ -66,9 +66,8 @@ jobs:
           done
 
       - name: Bibliography coverage gate
-        run: |
-          EXIST_REST=http://localhost:8081/exist/rest/db ./scripts/check-bibl-coverage.sh \
-            | tee bibl-coverage.log
+        # Queries via in-container Java client (BetMas#287 disabled REST ?_query=).
+        run: ./scripts/check-bibl-coverage.sh | tee bibl-coverage.log
 
       - name: Upload coverage log
         if: failure()
