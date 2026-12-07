@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T15:12:12.461Z",
+  "generatedAt": "2026-12-07T14:59:15.292Z",
   "pages": [
     {
       "path": "/",
       "scores": {
-        "performance": 79,
+        "performance": 78,
         "accessibility": 79,
         "best-practices": 93,
         "seo": 50
@@ -112,7 +112,7 @@
     {
       "path": "/persons/PRS9429Tewodros/main",
       "scores": {
-        "performance": 41,
+        "performance": 40,
         "accessibility": 69,
         "best-practices": 100,
         "seo": 58
@@ -136,7 +136,7 @@
     {
       "path": "/visualizations.html",
       "scores": {
-        "performance": 85,
+        "performance": 84,
         "accessibility": 88,
         "best-practices": 96,
         "seo": 54
@@ -148,7 +148,7 @@
     {
       "path": "/works/LIT1709Kebran/main",
       "scores": {
-        "performance": 41,
+        "performance": 40,
         "accessibility": 61,
         "best-practices": 100,
         "seo": 58
