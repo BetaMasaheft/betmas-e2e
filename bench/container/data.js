@@ -1,66 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796554117863,
+  "lastUpdate": 1796644897301,
   "repoUrl": "https://github.com/BetaMasaheft/betmas-e2e",
   "entries": {
     "Container slow pages": [
-      {
-        "commit": {
-          "author": {
-            "name": "Duncan Paterson",
-            "username": "duncdrum",
-            "email": "duncdrum@users.noreply.github.com"
-          },
-          "committer": {
-            "name": "GitHub",
-            "username": "web-flow",
-            "email": "noreply@github.com"
-          },
-          "id": "d367f6e5b0238e184d3bc8573ece3682d118c83d",
-          "message": "Merge pull request #91 from BetaMasaheft/dp-readme-ci\n\nAlign README with current CI and compose baseUrl",
-          "timestamp": "2026-08-21T15:10:26Z",
-          "url": "https://github.com/BetaMasaheft/betmas-e2e/commit/d367f6e5b0238e184d3bc8573ece3682d118c83d"
-        },
-        "date": 1787542609920,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "newsearch-mss-filter",
-            "value": 3435,
-            "unit": "ms",
-            "extra": "target=container budget=25000ms samples=[7173, 3435, 3160]"
-          },
-          {
-            "name": "manuscripts-browse",
-            "value": 836,
-            "unit": "ms",
-            "extra": "target=container budget=10000ms samples=[8089, 790, 836]"
-          },
-          {
-            "name": "catalogues-list",
-            "value": 331,
-            "unit": "ms",
-            "extra": "target=container budget=5000ms samples=[1234, 331, 331]"
-          },
-          {
-            "name": "decorations",
-            "value": 11406,
-            "unit": "ms",
-            "extra": "target=container budget=60000ms samples=[14581, 11406, 10940]"
-          },
-          {
-            "name": "additions",
-            "value": 7258,
-            "unit": "ms",
-            "extra": "target=container budget=60000ms samples=[9544, 7010, 7258]"
-          },
-          {
-            "name": "work-text",
-            "value": 2906,
-            "unit": "ms",
-            "extra": "target=container budget=20000ms samples=[3989, 2822, 2906]"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -6120,6 +6062,82 @@ window.BENCHMARK_DATA = {
             "value": 12,
             "unit": "ms",
             "extra": "target=container budget=20000ms samples=[2737, 12, 5]"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Duncan Paterson",
+            "username": "duncdrum",
+            "email": "duncdrum@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "82db45888b0343318161474eb12b66a21e01c72b",
+          "message": "Merge pull request #145 from BetaMasaheft/dependabot/npm_and_yarn/cypress-16.5.0\n\nchore(deps-dev): bump cypress from 16.4.0 to 16.5.0",
+          "timestamp": "2026-12-07T09:58:13Z",
+          "url": "https://github.com/BetaMasaheft/betmas-e2e/commit/82db45888b0343318161474eb12b66a21e01c72b"
+        },
+        "date": 1796644895750,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "catalog-hp1-smoke",
+            "value": 13474,
+            "unit": "ms",
+            "extra": "target=container stat=p95 budget=30000ms samples=[13474, 7, 8]"
+          },
+          {
+            "name": "catalog-hp2-institutions",
+            "value": 4467,
+            "unit": "ms",
+            "extra": "target=container stat=p95 budget=10000ms samples=[4467, 291, 325]"
+          },
+          {
+            "name": "catalog-hp4-bibliography",
+            "value": 3973,
+            "unit": "ms",
+            "extra": "target=container stat=p95 budget=30000ms samples=[3973, 7, 8]"
+          },
+          {
+            "name": "newsearch-mss-filter",
+            "value": 28,
+            "unit": "ms",
+            "extra": "target=container budget=25000ms samples=[7352, 23, 28]"
+          },
+          {
+            "name": "manuscripts-browse",
+            "value": 80,
+            "unit": "ms",
+            "extra": "target=container budget=10000ms samples=[994, 80, 17]"
+          },
+          {
+            "name": "catalogues-list",
+            "value": 4,
+            "unit": "ms",
+            "extra": "target=container budget=5000ms samples=[490, 3, 4]"
+          },
+          {
+            "name": "decorations",
+            "value": 12,
+            "unit": "ms",
+            "extra": "target=container budget=60000ms samples=[12743, 12, 6]"
+          },
+          {
+            "name": "additions",
+            "value": 14,
+            "unit": "ms",
+            "extra": "target=container budget=60000ms samples=[14272, 11, 14]"
+          },
+          {
+            "name": "work-text",
+            "value": 5,
+            "unit": "ms",
+            "extra": "target=container budget=20000ms samples=[2371, 5, 5]"
           }
         ]
       }
