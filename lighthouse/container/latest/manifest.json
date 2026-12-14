@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:59:15.292Z",
+  "generatedAt": "2026-12-14T20:48:13.580Z",
   "pages": [
     {
       "path": "/",
@@ -10,19 +10,19 @@
         "seo": 50
       },
       "detailHref": "root.html",
-      "reportHref": "root.report.html",
+      "reportHref": null,
       "failing": 4
     },
     {
       "path": "/about.html",
       "scores": {
-        "performance": 87,
+        "performance": 86,
         "accessibility": 81,
         "best-practices": 96,
         "seo": 58
       },
       "detailHref": "about.html",
-      "reportHref": "about.report.html",
+      "reportHref": null,
       "failing": 4
     },
     {
@@ -34,7 +34,7 @@
         "seo": 58
       },
       "detailHref": "authority-files__list.html",
-      "reportHref": "authority-files__list.report.html",
+      "reportHref": null,
       "failing": 2
     },
     {
@@ -46,44 +46,32 @@
         "seo": 50
       },
       "detailHref": "catalogues__list.html",
-      "reportHref": "catalogues__list.report.html",
+      "reportHref": null,
       "failing": 3
     },
     {
       "path": "/compare",
       "scores": {
-        "performance": 79,
+        "performance": 85,
         "accessibility": 85,
         "best-practices": 96,
         "seo": 58
       },
       "detailHref": "compare.html",
-      "reportHref": "compare.report.html",
+      "reportHref": null,
       "failing": 2
     },
     {
       "path": "/help.html",
       "scores": {
-        "performance": 84,
+        "performance": 89,
         "accessibility": 84,
         "best-practices": 96,
         "seo": 45
       },
       "detailHref": "help.html",
-      "reportHref": "help.report.html",
+      "reportHref": null,
       "failing": 2
-    },
-    {
-      "path": "/manuscripts/ESap028/main",
-      "scores": {
-        "performance": 42,
-        "accessibility": 68,
-        "best-practices": 100,
-        "seo": 58
-      },
-      "detailHref": "manuscripts__ESap028__main.html",
-      "reportHref": "manuscripts__ESap028__main.report.html",
-      "failing": 7
     },
     {
       "path": "/manuscripts/browse",
@@ -94,32 +82,20 @@
         "seo": 50
       },
       "detailHref": "manuscripts__browse.html",
-      "reportHref": "manuscripts__browse.report.html",
+      "reportHref": null,
       "failing": 2
     },
     {
       "path": "/newSearch.html",
       "scores": {
-        "performance": 82,
+        "performance": 86,
         "accessibility": 81,
         "best-practices": 96,
         "seo": 50
       },
       "detailHref": "newSearch.html",
-      "reportHref": "newSearch.report.html",
+      "reportHref": null,
       "failing": 4
-    },
-    {
-      "path": "/persons/PRS9429Tewodros/main",
-      "scores": {
-        "performance": 40,
-        "accessibility": 69,
-        "best-practices": 100,
-        "seo": 58
-      },
-      "detailHref": "persons__PRS9429Tewodros__main.html",
-      "reportHref": "persons__PRS9429Tewodros__main.report.html",
-      "failing": 6
     },
     {
       "path": "/simpleSearch.html",
@@ -130,44 +106,32 @@
         "seo": 54
       },
       "detailHref": "simpleSearch.html",
-      "reportHref": "simpleSearch.report.html",
+      "reportHref": null,
       "failing": 3
     },
     {
       "path": "/visualizations.html",
       "scores": {
-        "performance": 84,
+        "performance": 87,
         "accessibility": 88,
         "best-practices": 96,
         "seo": 54
       },
       "detailHref": "visualizations.html",
-      "reportHref": "visualizations.report.html",
+      "reportHref": null,
       "failing": 1
     },
     {
       "path": "/works/LIT1709Kebran/main",
       "scores": {
-        "performance": 40,
+        "performance": 36,
         "accessibility": 61,
         "best-practices": 100,
         "seo": 58
       },
       "detailHref": "works__LIT1709Kebran__main.html",
-      "reportHref": "works__LIT1709Kebran__main.report.html",
+      "reportHref": null,
       "failing": 7
-    },
-    {
-      "path": "/works/LIT1709Kebran/text",
-      "scores": {
-        "performance": 28,
-        "accessibility": 76,
-        "best-practices": 96,
-        "seo": 58
-      },
-      "detailHref": "works__LIT1709Kebran__text.html",
-      "reportHref": "works__LIT1709Kebran__text.report.html",
-      "failing": 4
     }
   ]
 }
