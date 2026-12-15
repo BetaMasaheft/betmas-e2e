@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797270433664,
+  "lastUpdate": 1797371830328,
   "repoUrl": "https://github.com/BetaMasaheft/betmas-e2e",
   "entries": {
     "Staging slow pages": [
@@ -3648,6 +3648,82 @@ window.BENCHMARK_DATA = {
             "value": 184,
             "unit": "ms",
             "extra": "target=staging budget=60000ms samples=[5533, 184, 183]"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Duncan Paterson",
+            "username": "duncdrum",
+            "email": "duncdrum@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "499ec367859e8bb032a006074444cc6267a2cc05",
+          "message": "Merge pull request #147 from BetaMasaheft/dependabot/npm_and_yarn/cypress-16.5.1\n\nchore(deps-dev): bump cypress from 16.5.0 to 16.5.1",
+          "timestamp": "2026-12-14T09:34:20Z",
+          "url": "https://github.com/BetaMasaheft/betmas-e2e/commit/499ec367859e8bb032a006074444cc6267a2cc05"
+        },
+        "date": 1797371829783,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "catalog-hp1-smoke",
+            "value": 8951,
+            "unit": "ms",
+            "extra": "target=staging stat=p95 budget=30000ms samples=[8951, 341, 339]"
+          },
+          {
+            "name": "catalog-hp2-institutions",
+            "value": 676,
+            "unit": "ms",
+            "extra": "target=staging stat=p95 budget=10000ms samples=[676, 544, 530]"
+          },
+          {
+            "name": "catalog-hp4-bibliography",
+            "value": 3560,
+            "unit": "ms",
+            "extra": "target=staging stat=p95 budget=30000ms samples=[3560, 339, 333]"
+          },
+          {
+            "name": "newsearch-mss-filter",
+            "value": 225,
+            "unit": "ms",
+            "extra": "target=staging budget=30000ms samples=[8471, 225, 120]"
+          },
+          {
+            "name": "manuscripts-browse",
+            "value": 220,
+            "unit": "ms",
+            "extra": "target=staging budget=10000ms samples=[2334, 220, 118]"
+          },
+          {
+            "name": "catalogues-list",
+            "value": 114,
+            "unit": "ms",
+            "extra": "target=staging budget=5000ms samples=[612, 114, 112]"
+          },
+          {
+            "name": "decorations",
+            "value": 121,
+            "unit": "ms",
+            "extra": "target=staging budget=60000ms samples=[21224, 121, 119]"
+          },
+          {
+            "name": "additions",
+            "value": 221,
+            "unit": "ms",
+            "extra": "target=staging budget=60000ms samples=[20476, 221, 121]"
+          },
+          {
+            "name": "work-text",
+            "value": 116,
+            "unit": "ms",
+            "extra": "target=staging budget=60000ms samples=[3952, 116, 116]"
           }
         ]
       }
