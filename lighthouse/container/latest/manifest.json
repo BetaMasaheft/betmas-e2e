@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T11:49:37.698Z",
+  "generatedAt": "2026-12-28T13:06:23.409Z",
   "pages": [
     {
       "path": "/",
       "scores": {
-        "performance": 78,
+        "performance": 79,
         "accessibility": 79,
         "best-practices": 93,
         "seo": 50
@@ -16,7 +16,7 @@
     {
       "path": "/about.html",
       "scores": {
-        "performance": 86,
+        "performance": 84,
         "accessibility": 81,
         "best-practices": 96,
         "seo": 58
@@ -28,7 +28,7 @@
     {
       "path": "/authority-files/list",
       "scores": {
-        "performance": 76,
+        "performance": 74,
         "accessibility": 90,
         "best-practices": 100,
         "seo": 58
@@ -40,7 +40,7 @@
     {
       "path": "/catalogues/list",
       "scores": {
-        "performance": 90,
+        "performance": 91,
         "accessibility": 75,
         "best-practices": 100,
         "seo": 50
@@ -52,7 +52,7 @@
     {
       "path": "/compare",
       "scores": {
-        "performance": 82,
+        "performance": 76,
         "accessibility": 85,
         "best-practices": 96,
         "seo": 58
@@ -76,7 +76,7 @@
     {
       "path": "/manuscripts/ESap028/main",
       "scores": {
-        "performance": 41,
+        "performance": 42,
         "accessibility": 68,
         "best-practices": 100,
         "seo": 58
@@ -100,7 +100,7 @@
     {
       "path": "/newSearch.html",
       "scores": {
-        "performance": 85,
+        "performance": 82,
         "accessibility": 81,
         "best-practices": 96,
         "seo": 50
@@ -112,7 +112,7 @@
     {
       "path": "/persons/PRS9429Tewodros/main",
       "scores": {
-        "performance": 40,
+        "performance": 41,
         "accessibility": 69,
         "best-practices": 100,
         "seo": 58
@@ -148,7 +148,7 @@
     {
       "path": "/works/LIT1709Kebran/main",
       "scores": {
-        "performance": 39,
+        "performance": 41,
         "accessibility": 61,
         "best-practices": 100,
         "seo": 58
